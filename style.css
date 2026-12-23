@@ -1,0 +1,35 @@
+.card.active{
+    background-color: aqua;
+}
+
+#github-link {
+  display: inline-block;
+  padding: 16px;
+}
+
+.menu {
+    display: none;
+    padding: 16px;
+}
+
+.menu.open {
+    display: flex;
+    gap: 16px;
+}
+
+.card.selected {
+    background-color: antiquewhite;
+}
+.card.featured {
+    border: 4px solid orangered;
+}
+
+.card.selected{
+    background-color: blanchedalmond;
+}
+
+#order:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
